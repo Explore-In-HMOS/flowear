@@ -28,7 +28,7 @@ It supports a more informed and mindful daily routine.
 ## Stack (Languages, Frameworks, Tools, Libraries, *3rd Party)
 
 - **Languages**: ArkTS, ArkUI
-- **Frameworks**: Framework: ArkUI (HarmonyOS NEXT)
+- **Frameworks**: Framework: ArkUI (HarmonyOS)
 - **Tools**: DevEco Studio Version 5.1.0 (API 18)
 - **Libraries**:
     - `@kit.ArkUI`
