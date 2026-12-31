@@ -1,4 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+>
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/flowear/), or [browse all samples](https://explore-in-hmos.github.io/).
 
 # Flowear
 A health application that offers period tracking, mood checking and personalized health recommendations based on your mood. Helping you better understand your body and emotional state.
